@@ -2,7 +2,7 @@ package LWP::Protocol::loopback;
 
 use strict;
 
-our $VERSION = '6.79';
+our $VERSION = '6.81';
 
 require HTTP::Response;
 
